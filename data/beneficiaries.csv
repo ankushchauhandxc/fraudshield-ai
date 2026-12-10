@@ -1,0 +1,7 @@
+beneficiary_id,customer_id,created_at,payee_name_masked,account_ref_masked,registration_event_id
+BEN-0002,CUST-SYN-7821,2026-06-01T10:00:00,J*** M*****,****2231,
+BEN-0001,CUST-SYN-7821,2026-12-09T09:04:00,R**** K****,****7790,EV-003
+BEN-0100,CUST-SYN-0100,2026-02-01T10:00:00,A**** B****,****1200,
+BEN-0101,CUST-SYN-0101,2026-02-01T10:00:00,A**** B****,****1200,
+BEN-0102,CUST-SYN-0102,2026-02-01T10:00:00,A**** B****,****1200,
+BEN-0103,CUST-SYN-0103,2026-02-01T10:00:00,A**** B****,****1200,

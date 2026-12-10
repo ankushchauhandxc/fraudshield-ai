@@ -1,0 +1,8 @@
+customer_id,home_city,home_country,travel_notice_country,travel_notice_start,travel_notice_end
+CUST-SYN-7821,Brisbane,AU,,,
+CUST-SYN-0002,Brisbane,AU,,,
+CUST-SYN-0003,Sydney,AU,ID,2026-12-05T00:00:00,2026-12-15T23:59:59
+CUST-SYN-0100,Brisbane,AU,,,
+CUST-SYN-0101,Sydney,AU,,,
+CUST-SYN-0102,Melbourne,AU,,,
+CUST-SYN-0103,Perth,AU,,,
